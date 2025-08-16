@@ -18,7 +18,7 @@ function Summarizer() {
 
     setLoading(true)
     try {
-      const response = await fetch('http://localhost:5000/api/summarize', {
+      const response = await fetch('https://ai-meeting-notes-summarizer-1-e9eg.onrender.com/api/summarize', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ transcript, instruction })
@@ -68,7 +68,7 @@ function Summarizer() {
     setEmailLoading(true)
     try {
       const recipientList = recipients.split(',').map(email => email.trim())
-      const response = await fetch('http://localhost:5000/api/email/send', {
+      const response = await fetch('https://ai-meeting-notes-summarizer-1-e9eg.onrender.com/api/email/send', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ recipients: recipientList, subject, summary })
