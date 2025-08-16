@@ -1,0 +1,17 @@
+.app {
+  min-height: calc(100vh - 80px);
+  background: white;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+main {
+  padding-bottom: 2rem;
+}
+
+@media (max-width: 768px) {
+  .app {
+    padding: 1rem;
+  }
+}
